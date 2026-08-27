@@ -1,0 +1,29 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Data files
+data/
+*.json
+*.csv
+
+# Python
+__pycache__/
+.venv
+venv/
+*.py[cod]
+pytest_cache
+dist/
